@@ -4,3 +4,8 @@
 - Hostname danielgascon-nextcloud, acceso por SSH (192.168.50.10)
 - Instalados los módulos PHP necesarios para Nextcloud y activados los módulos de Apache (rewrite, headers, env, dir, mime, ssl)
 - Ampliado el volumen lógico de 10 GB a 18 GB con lvextend y subida la RAM de la VM
+
+## Paso 2: instalación de Nextcloud
+- Descargado Nextcloud en /var/www/nextcloud, Virtual Host con HTTPS autofirmado y dominio nextcloud-gascon.local
+- Asistente completado con el usuario dgs_admin y la base de datos nextcloud
+- Corregidos los avisos del panel: resolución del dominio en la VM, región telefónica, ventana de mantenimiento, caché APCu, migraciones MIME, índices de la BD, InnoDB y OPcache
