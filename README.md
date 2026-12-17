@@ -9,3 +9,7 @@
 - Descargado Nextcloud en /var/www/nextcloud, Virtual Host con HTTPS autofirmado y dominio nextcloud-gascon.local
 - Asistente completado con el usuario dgs_admin y la base de datos nextcloud
 - Corregidos los avisos del panel: resolución del dominio en la VM, región telefónica, ventana de mantenimiento, caché APCu, migraciones MIME, índices de la BD, InnoDB y OPcache
+
+## Paso 3: usuarios, grupos y cuotas
+- Grupos Direccion y Desarrollo
+- Usuarios laura y marta (Direccion, 5 GB) y pablo (Desarrollo, 2 GB)
