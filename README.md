@@ -13,3 +13,7 @@
 ## Paso 3: usuarios, grupos y cuotas
 - Grupos Direccion y Desarrollo
 - Usuarios laura y marta (Direccion, 5 GB) y pablo (Desarrollo, 2 GB)
+
+## Paso 4: compartición de archivos
+- Carpeta Documentos Direccion compartida con marta (edición)
+- Normas.txt compartido con el grupo Desarrollo (solo lectura) y enlace público con contraseña y caducidad
