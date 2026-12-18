@@ -22,3 +22,7 @@
 - Calendario compartido con el grupo Direccion con 2 eventos.
 - Instalada la app Deck: tablero con 3 columnas y tarjetas asignadas con fecha límite.
 - Nota creada con la app Notes.
+
+## Copia de seguridad
+- Modo mantenimiento con occ, volcado de la base de datos con mariadb-dump y compresión de data y config con tar.
+- Nextcloud Office no arrancó: coolforkit falla al iniciar el servidor integrado en esta versión de Ubuntu.
