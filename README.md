@@ -17,3 +17,8 @@
 ## Paso 4: compartición de archivos
 - Carpeta Documentos Direccion compartida con marta (edición)
 - Normas.txt compartido con el grupo Desarrollo (solo lectura) y enlace público con contraseña y caducidad
+
+## Calendario, Deck y Notas
+- Calendario compartido con el grupo Direccion con 2 eventos.
+- Instalada la app Deck: tablero con 3 columnas y tarjetas asignadas con fecha límite.
+- Nota creada con la app Notes.
